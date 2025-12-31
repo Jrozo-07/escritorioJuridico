@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Buscador de Servicios Jurídicos</title>
+ <link rel="stylesheet" href="./structure/styles/servicios.css">
+ <link rel="stylesheet" href="./structure/styles/menu.css">
+ <body>
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-crown"></i>
+                <span>Escritorio Juridico R.G</span>
+            </a>
+            
+            
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="/index.html" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="./servicios.html"><i class="fas fa-concierge-bell"></i> Servicios</a></li>
+                    <li><a href="./acerca-de-nostros.html"><i class="fas fa-users"></i> Nosotros</a></li>
+                    <li><a href="./contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li><a href="./mas-informacion.html"><i class="fas fa-info-circle"></i> Más información</a></li>
+ <li><a href="./login-admin.html" target="_blank"><i class="fas fa-sign-in-alt"></i> Login</a></li>                </ul>
+            </nav>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú de navegación">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <div class="mobile-overlay" id="mobileOverlay"></div>
+        
+        
+        <nav class="mobile-nav" id="mobileNav">
+            <ul>
+                <li><a href="/index.html" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="./servicios.html"><i class="fas fa-concierge-bell"></i> Servicios</a></li>
+                    <li><a href="./acerca-de-nostros.html"><i class="fas fa-users"></i> Nosotros</a></li>
+                    <li><a href="./contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+                    <li><a href="./mas-informacion.html"><i class="fas fa-info-circle"></i> Más información</a></li>
+ <li><a href="./login-admin.html" target="_blank"><i class="fas fa-sign-in-alt"></i> Login</a></li>            </ul>
+        </nav>
+    </header>
+
+<body>
+ <div class="container">
+  <h1>Buscar Servicios Jurídicos</h1>
+  <input type="text" id="searchInput" placeholder="Buscar por servicio o descripción...">
+  <div id="results">
+   </div>
+ </div>
+ <script src="./structure/js/servicios.js"></script>
+  <script src="./structure/js/menu.js"></script>
+</body>
+</html>

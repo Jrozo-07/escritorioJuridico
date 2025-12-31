@@ -1,0 +1,151 @@
+
+:root {
+    --primary-gold: #af874c;
+    --dark-gray: #1a1a1a;
+    --medium-gray: #2d2d2d;
+    --light-gray: #f8f9fa;
+    --white: #ffffff;
+    --text-dark: #333333;
+    --text-light: rgba(255, 255, 255, 0.9);
+    --shadow-light: rgba(0, 0, 0, 0.1);
+    --shadow-medium: rgba(0, 0, 0, 0.2);
+    --shadow-heavy: rgba(0, 0, 0, 0.4);
+    --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--white);
+    overflow-x: hidden;
+    padding-top: 15rem;
+}
+
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: var(--primary-gold);
+    margin: 3rem 0 2rem 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+.contact-info {
+    background: var(--light-gray);
+    border-radius: 12px;
+    padding: 3rem;
+    margin: 2rem auto;
+    max-width: 600px;
+    box-shadow: 0 4px 20px var(--shadow-light);
+    transition: var(--transition);
+}
+
+.contact-info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px var(--shadow-medium);
+}
+
+.contact-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: var(--white);
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-gold);
+}
+
+.contact-label {
+    font-weight: 600;
+    color: var(--dark-gray);
+    min-width: 120px;
+    font-size: 1.6rem;
+}
+
+.correo, .telefono {
+    color: var(--text-dark);
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+body.dark-mode {
+    background-color: var(--dark-gray);
+    color: var(--text-light);
+}
+
+body.dark-mode .contact-info {
+    background: var(--medium-gray);
+}
+
+body.dark-mode .contact-row {
+    background: var(--dark-gray);
+}
+
+body.dark-mode .contact-label {
+    color: var(--text-light);
+}
+
+body.dark-mode .correo,
+body.dark-mode .telefono {
+    color: var(--text-light);
+}
+
+body.dark-mode h2 {
+    color: var(--primary-gold);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding-top: 12rem;
+        padding-left: 2rem;
+        padding-right: 2rem;
+    }
+    
+    h2 {
+        font-size: 2.4rem;
+    }
+    
+    .contact-info {
+        padding: 2rem;
+        margin: 1rem auto;
+    }
+    
+    .contact-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .contact-label {
+        min-width: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding-top: 10rem;
+    }
+    
+    h2 {
+        font-size: 2rem;
+    }
+    
+    .contact-info {
+        padding: 1.5rem;
+    }
+}

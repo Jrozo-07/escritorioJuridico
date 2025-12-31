@@ -1,0 +1,62 @@
+[
+  {
+   "id": "divorcio_mutuo_acuerdo",
+   "servicio": "Divorcio de Mutuo Acuerdo",
+   "descripcion": "Proceso legal para disolver el matrimonio cuando ambas partes están de acuerdo en los términos.",
+   "precio": 100
+  },
+  {
+   "id": "divorcio_contencioso",
+   "servicio": "Divorcio Contencioso",
+   "descripcion": "Proceso legal para disolver el matrimonio cuando no existe acuerdo entre las partes, requiriendo una resolución judicial.",
+   "precio": 500
+  },
+  {
+   "id": "redaccion_contrato_compraventa",
+   "servicio": "Redacción de Contrato de Compraventa",
+   "descripcion": "Elaboración de un documento legal que formaliza la transferencia de propiedad de un bien a cambio de un precio.",
+   "precio": 40
+  },
+  {
+   "id": "redaccion_contrato_arrendamiento",
+   "servicio": "Redacción de Contrato de Arrendamiento",
+   "descripcion": "Creación de un acuerdo legal que regula el alquiler de una propiedad entre el arrendador y el arrendatario.",
+   "precio": 30
+  },
+  {
+   "id": "traspaso_propiedad_inmueble",
+   "servicio": "Traspaso de Propiedad Inmueble",
+   "descripcion": "Gestión legal para transferir la titularidad de un bien inmueble de una persona a otra.",
+   "precio":50
+  },
+  {
+   "id": "traspaso_vehiculo",
+   "servicio": "Traspaso de Vehículo",
+   "descripcion": "Trámite legal para cambiar la titularidad de un vehículo automotor.",
+   "precio": 35
+  },
+  {
+   "id": "poder_notarial",
+   "servicio": "Otorgamiento de Poder Notarial",
+   "descripcion": "Formalización ante notario de un documento que autoriza a una persona a actuar en nombre de otra.",
+   "precio": 35
+  },
+  {
+   "id": "asesoramiento_legal_inmobiliario",
+   "servicio": "Asesoramiento Legal Inmobiliario",
+   "descripcion": "Consulta legal para resolver dudas y obtener orientación en temas relacionados con bienes raíces.",
+   "precio": 30
+  },
+  {
+   "id": "gestion_herencia",
+   "servicio": "Gestión de Herencia",
+   "descripcion": "Proceso legal para la distribución de los bienes de una persona fallecida entre sus herederos.",
+   "precio": 60
+  },
+  {
+   "id": "revision_contrato",
+   "servicio": "Revisión de Contrato",
+   "descripcion": "Análisis legal de un contrato para identificar cláusulas importantes, riesgos y posibles modificaciones.",
+   "precio": 30
+  }
+ ]

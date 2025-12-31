@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./structure/styles/dashboard.css">
+    
+</head>
+<body>
+    
+    <div class="sidebar">
+        <div class="logo-container">
+            <div class="logo">
+                <i class="fas fa-balance-scale"></i>
+                <span>Escritorio Juridico R.G</span>
+            </div>
+        </div>
+        
+        <div class="nav-menu">
+            <div class="nav-item active" data-content="dashboard">
+                <i class="fas fa-home"></i>
+                <span>Inicio</span>
+            </div>
+            <div class="nav-item" data-content="glosario">
+                <i class="fas fa-book"></i>
+                <span>Glosario Jurídico</span>
+            </div>
+            <div class="nav-item" data-content="tareas">
+                <i class="fas fa-tasks"></i>
+                <span>Gestor de Tareas</span>
+            </div>
+            <div class="nav-item logout-btn">
+                <i class="fas fa-sign-out-alt"></i>
+                <span>Cerrar Sesión</span>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="main-content">
+        <div class="content-container">
+            
+            <div class="header">
+                <div class="header-title">
+                    <h1>Escritorio Juridico R.G</h1>
+                    <p>Binvenido Abogado!!</p>
+                </div>
+                <div class="header-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <div class="user-profile">
+                        <div class="user-name">Abogado Demo</div>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="content-section" id="glosario">
+                <div class="glossary-container">
+                    <div class="glossary-header">
+                        <h2>Glosario Jurídico</h2>
+                    </div>
+                    <div class="glossary-body">
+                        <div class="letter-tabs" id="letterTabs"></div>
+                        <div class="letter-content" id="letterContent"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section" id="tareas">
+                <div class="tasks-container">
+                    <div class="tasks-header">
+                        <h2>Gestor de Tareas Legales</h2>
+                    </div>
+                    <div class="tasks-body">
+                        <form id="taskForm" class="task-form">
+                            <div class="form-group">
+                                <label for="taskName">Nombre de la tarea</label>
+                                <input type="text" id="taskName" placeholder="Preparar demanda..." required>
+                            </div>
+                            <div class="form-group">
+                                <label for="taskDate">Fecha límite</label>
+                                <input type="date" id="taskDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="taskDescription">Descripción</label>
+                                <textarea id="taskDescription" placeholder="Detalles de la tarea..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="taskPriority">Prioridad</label>
+                                <select id="taskPriority" required>
+                                    <option value="Alta">Alta</option>
+                                    <option value="Media" selected>Media</option>
+                                    <option value="Baja">Baja</option>
+                                </select>
+                            </div>
+                            <div class="form-group" style="grid-column: span 2;">
+                                <button type="submit" class="btn">Agregar Tarea</button>
+                            </div>
+                        </form>
+                        
+                        <div class="task-filters">
+                            <label>Filtrar por prioridad:</label>
+                            <select id="filterPriority">
+                                <option value="">Todas</option>
+                                <option value="Alta">Alta</option>
+                                <option value="Media">Media</option>
+                                <option value="Baja">Baja</option>
+                            </select>
+                        </div>
+                        
+                        <div class="task-list">
+                            <div class="task-header task-item">
+                                <div>Tarea</div>
+                                <div>Descripción</div>
+                                <div>Fecha</div>
+                                <div>Prioridad</div>
+                                <div>Acciones</div>
+                            </div>
+                            <div id="taskList"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+          <script src="structure/js/script-deshboard.js"></script>
+
+</body>
+</html>
